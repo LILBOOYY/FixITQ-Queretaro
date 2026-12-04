@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "209328551762",
+    "project_id": "fixitq-774c5",
+    "storage_bucket": "fixitq-774c5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:209328551762:android:d37c3dc3c6e0e0e273ac8b",
+        "android_client_info": {
+          "package_name": "com.tecnm.fixitq"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCgj2Sb7PFp3HtNIUXOxRIh-3d-Sgb6mXY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="#F5F7FA">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:id="@+id/tvDetalleTitulo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Título de incidencia"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#1B396A" />
+
+        <TextView
+            android:id="@+id/tvDetalleMeta"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:text="Edificio • Prioridad • Estatus"
+            android:textSize="13sp"
+            android:textColor="#4A5568" />
+
+        <TextView
+            android:id="@+id/tvDetalleDescripcion"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="Descripción..."
+            android:textSize="15sp"
+            android:textColor="#2D3748" />
+
+        <TextView
+            android:id="@+id/tvDetalleCoords"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Coordenadas: -"
+            android:textSize="12sp"
+            android:textColor="#718096" />
+
+        <ImageView
+            android:id="@+id/ivDetalleFoto"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:layout_marginTop="12dp"
+            android:scaleType="centerCrop"
+            android:visibility="gone"
+            android:contentDescription="Foto de evidencia" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Comentarios / Seguimiento"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:textColor="#1B396A" />
+
+        <TextView
+            android:id="@+id/tvListaComentarios"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:text="Sin comentarios aún."
+            android:textSize="13sp"
+            android:textColor="#4A5568" />
+
+        <!-- Controles exclusivos de Mantenimiento / Admin -->
+        <LinearLayout
+            android:id="@+id/layoutAdminControles"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:orientation="vertical"
+            android:visibility="gone">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Actualizar estatus (Mantenimiento / Admin)"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:textColor="#1B396A" />
+
+            <Spinner
+                android:id="@+id/spEstatus"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginTop="6dp" />
+        </LinearLayout>
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:hint="Agregar comentario o actualización">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/etNuevoComentario"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="textCapSentences" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnGuardarCambios"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginTop="16dp"
+            android:text="Guardar seguimiento"
+            android:backgroundTint="#1B396A" />
+
+    </LinearLayout>
+</ScrollView>
